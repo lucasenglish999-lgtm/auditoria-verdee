@@ -61,5 +61,38 @@
     </select>
     <button>Gerar Diagnóstico</button>
   </div>
+  <script>
+function gerarRelatorio(){
+  let empresa = document.getElementById("empresa").value;
+  let energia = parseFloat(document.getElementById("energia").value);
+  let agua = parseFloat(document.getElementById("agua").value);
+  let residuos = parseFloat(document.getElementById("residuos").value);
+
+  if(!empresa || isNaN(energia) || isNaN(agua) || isNaN(residuos)){
+    alert("Preencha todos os campos corretamente!");
+    return;
+  }
+
+  let pontuacao = 100;
+
+  if(energia > 300) pontuacao -= 30;
+  if(agua > 500) pontuacao -= 30;
+  if(residuos > 50) pontuacao -= 40;
+
+  let resultado = "";
+  if(pontuacao >= 80){
+    resultado = "Excelente nível de sustentabilidade! 🌿";
+  } else if(pontuacao >= 50){
+    resultado = "Nível médio. Pode melhorar ♻️";
+  } else {
+    resultado = "Alto impacto ambiental. Precisa melhorar 🚨";
+  }
+
+  document.getElementById("relatorio").innerHTML =
+    `<p><strong>${empresa}</strong></p>
+     <p>Pontuação: ${pontuacao}</p>
+     <p>${resultado}</p>`;
+}
+</script>
 </body>
 </html>
