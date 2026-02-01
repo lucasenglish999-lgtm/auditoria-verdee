@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Auditoria Verde</title>
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#0f172a;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+    .box{
+      background:#1e293b;
+      padding:40px;
+      border-radius:12px;
+      text-align:center;
+      width:90%;
+      max-width:500px;
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+    }
+    h1{
+      color:#22c55e;
+      margin-bottom:10px;
+    }
+    input, select{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:none;
+      border-radius:6px;
+    }
+    button{
+      background:#22c55e;
+      color:black;
+      padding:12px;
+      width:100%;
+      border:none;
+      border-radius:6px;
+      font-weight:bold;
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Auditoria Verde</h1>
+    <p>Diagnóstico Ambiental Automático</p>
+
+    <input type="text" placeholder="Nome da empresa" />
+    <select>
+      <option>Tipo de atividade</option>
+      <option>Restaurante</option>
+      <option>Escritório</option>
+      <option>Loja</option>
+    </select>
+    <button>Gerar Diagnóstico</button>
+  </div>
+</body>
+</html>
